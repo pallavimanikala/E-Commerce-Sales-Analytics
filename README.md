@@ -8,6 +8,10 @@ This project analyzes e-commerce sales data to identify sales trends, top-perfor
 - Power BI
 - CSV Dataset
 
+## Dataset
+The dataset used in this project is a large e-commerce sales dataset and is not uploaded to this repository due to GitHub file size limitations.  
+The cleaned dataset was generated using Python after data cleaning and feature engineering.
+
 ## Key Features
 - Cleaned and processed raw sales data
 - Feature engineering for time-based analysis
